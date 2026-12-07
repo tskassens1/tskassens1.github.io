@@ -1,2 +1,5 @@
 # Overrides only the theme's footer credit line
 meta: ""
+
+tabs:
+  about: About Me
