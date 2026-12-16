@@ -1,7 +1,6 @@
 ---
 title: "My Home Lab: The Plan and the Hardware"
 date: 2026-12-15 03:46:17 -0700
-categories: [Home Lab]
 #image:
 #  path: /assets/img/posts/test-photo.png
 #  alt: A placeholder test photo
