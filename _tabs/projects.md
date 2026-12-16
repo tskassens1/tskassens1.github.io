@@ -5,8 +5,11 @@ order: 4
 
 
 
-## Home Lab Project
-- coming soon, in the works
+## Home Lab Project (In Progress)
+
+- Designing and building a home lab with a Proxmox cluster (ThinkPad T14s and a ThinkStation P330), an OPNsense firewall, a Cisco Catalyst switch, and a RAID 1 NAS for backups.
+- Deployed OPNsense as the edge firewall with the ISP router in bridge mode, and designed a segmented network of VLANs grouped by trust level and by which devices need to communicate with each other.
+- Building toward a security lab with Active Directory, Kali Linux, a SIEM, and an IDS to practice attacks and detection, documenting each phase on my [blog](/posts/home-lab-kickoff/).
 
 ## Virtual Pentesting Lab
  
